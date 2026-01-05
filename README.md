@@ -1,5 +1,7 @@
 # Hair Day ✨
 
+<img width="1920" height="1080" alt="Thumbnail" src="https://github.com/user-attachments/assets/79a56c39-c019-4553-986b-7edc26c2db7d" />
+
 A modern, responsive hair salon scheduling and management application designed to streamline appointment bookings and salon operations.
 
 ## About
